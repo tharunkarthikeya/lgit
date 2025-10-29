@@ -1,0 +1,95 @@
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Simple Responsive Website</title>
+		<meta name="description" content="A small responsive landing page created for the user." />
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="container header-inner">
+				<a class="brand" href="#">MyWebsite</a>
+				<button class="nav-toggle" aria-label="Open navigation">☰</button>
+				<nav class="site-nav">
+					<a href="#features">Features</a>
+					<a href="#about">About</a>
+					<a href="#contact">Contact</a>
+				</nav>
+			</div>
+		</header>
+
+		<main>
+			<section class="hero">
+				<div class="container hero-inner">
+					<h1>Beautiful, simple websites — fast.</h1>
+					<p class="lead">A small, responsive example site built with plain HTML, CSS and a touch of JavaScript.</p>
+					<p>
+						<a class="btn primary" href="#contact">Get in touch</a>
+						<a class="btn ghost" href="#features">See features</a>
+					</p>
+				</div>
+			</section>
+
+			<section id="features" class="container features">
+				<h2 class="section-title">Features</h2>
+				<div class="grid">
+					<article class="card">
+						<h3>Responsive</h3>
+						<p>Looks great on phones, tablets and desktop screens.</p>
+					</article>
+					<article class="card">
+						<h3>Accessible</h3>
+						<p>Keyboard friendly and uses semantic markup.</p>
+					</article>
+					<article class="card">
+						<h3>Lightweight</h3>
+						<p>Minimal CSS and no frameworks — fast to load.</p>
+					</article>
+				</div>
+			</section>
+
+			<section id="about" class="container about">
+				<h2 class="section-title">About</h2>
+				<p>This is a starter template you can adapt. It includes a header, hero, feature cards, and a contact form.</p>
+			</section>
+
+			<section id="contact" class="container contact">
+				<h2 class="section-title">Contact</h2>
+				<form id="contactForm" class="contact-form" novalidate>
+					<label>
+						Name
+						<input type="text" name="name" required />
+					</label>
+					<label>
+						Email
+						<input type="email" name="email" required />
+					</label>
+					<label>
+						Message
+						<textarea name="message" rows="5" required></textarea>
+					</label>
+					<div class="form-actions">
+						<button type="submit" class="btn primary">Send message</button>
+						<button type="reset" class="btn ghost">Reset</button>
+					</div>
+					<p id="formStatus" class="form-status" aria-live="polite"></p>
+				</form>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="container footer-inner">
+				<p>© <span id="year"></span> MyWebsite — Built with care.</p>
+				<nav class="footer-nav">
+					<a href="#">Privacy</a>
+					<a href="#">Terms</a>
+				</nav>
+			</div>
+		</footer>
+
+		<script src="script.js"></script>
+	</body>
+</html>
